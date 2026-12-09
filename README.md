@@ -11,3 +11,5 @@ Site estático publicado como Cloudflare Worker com static assets.
 
 A Cloudflare publica automaticamente a cada commit no branch `main`.
 Para publicar manualmente: `npx wrangler deploy`.
+
+_Última atualização: 9 de dezembro de 2026._
