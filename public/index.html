@@ -5,16 +5,110 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Biblioteca de Sites</title>
   <style>
-    body { font-family: system-ui, sans-serif; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f7f5f0; color: #222; }
-    main { text-align: center; padding: 2rem; }
-    h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-    p { color: #555; }
+    :root { --bg:#f7f5f0; --card:#fff; --ink:#222; --muted:#666; --line:#e4dfd4; --accent:#8a5a2b; }
+    * { box-sizing:border-box; }
+    body { font-family:system-ui,sans-serif; margin:0; background:var(--bg); color:var(--ink); }
+    header { max-width:960px; margin:0 auto; padding:2.5rem 1.25rem 1rem; }
+    h1 { font-size:2.2rem; margin:0 0 .25rem; }
+    header p { color:var(--muted); margin:0 0 1.25rem; }
+    #busca { width:100%; padding:.75rem 1rem; font-size:1rem; border:1px solid var(--line); border-radius:10px; background:#fff; }
+    main { max-width:960px; margin:0 auto; padding:0 1.25rem 3rem; }
+    h2 { font-size:1.1rem; margin:2rem 0 .75rem; color:var(--accent); }
+    h2 small { color:var(--muted); font-weight:normal; font-size:.85rem; margin-left:.25rem; }
+    ul { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:.75rem; }
+    .card { display:block; padding:.9rem 1rem; background:var(--card); border:1px solid var(--line); border-radius:10px; text-decoration:none; color:inherit; transition:border-color .15s, transform .15s; }
+    .card:hover, .card:focus { border-color:var(--accent); transform:translateY(-1px); }
+    .nome { display:block; font-weight:600; }
+    .url { display:block; font-size:.8rem; color:var(--muted); margin-top:.25rem; word-break:break-all; }
+    .vazio { color:var(--muted); display:none; margin-top:2rem; }
+    footer { text-align:center; color:var(--muted); font-size:.8rem; padding:1rem 0 2rem; }
   </style>
 </head>
 <body>
-  <main>
+  <header>
     <h1>Biblioteca de Sites</h1>
-    <p>Em breve, todos os sites reunidos aqui.</p>
+    <p>Todos os sites reunidos em um só lugar (27 sites).</p>
+    <input id="busca" type="search" placeholder="Buscar site..." aria-label="Buscar site">
+  </header>
+  <main>
+    <section>
+      <h2>Fé e estudo bíblico <small>4</small></h2>
+      <ul>
+        <li><a class="card" href="https://diretorio-oracoes.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório de Orações</span><span class="url">diretorio-oracoes.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://biblia-poliglota.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Bíblia Poliglota</span><span class="url">biblia-poliglota.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://leitor-multilingue.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Leitor Multilíngue</span><span class="url">leitor-multilingue.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://biblioteca-receitas.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Biblioteca de Receitas Espirituais e Alimentícias</span><span class="url">biblioteca-receitas.oracaobomdiajesus.workers.dev</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Diretórios <small>10</small></h2>
+      <ul>
+        <li><a class="card" href="https://diretorio-narracao-videos.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Narração de Vídeos</span><span class="url">diretorio-narracao-videos.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-enxoval.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Guia do Enxoval da Casa</span><span class="url">diretorio-enxoval.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-review.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório Review</span><span class="url">diretorio-review.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-drop-global.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório Drop Global</span><span class="url">diretorio-drop-global.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-mapa-astral.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório Mapa Astral</span><span class="url">diretorio-mapa-astral.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-saude-familiar.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório Saúde Familiar</span><span class="url">diretorio-saude-familiar.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-calendario.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório Calendário: datas importantes</span><span class="url">diretorio-calendario.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-conhecimentos-gerais.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório Conhecimentos Gerais</span><span class="url">diretorio-conhecimentos-gerais.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-doramas.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório Doramas</span><span class="url">diretorio-doramas.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-gmn.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório GMN</span><span class="url">diretorio-gmn.oracaobomdiajesus.workers.dev</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Estudos <small>2</small></h2>
+      <ul>
+        <li><a class="card" href="https://diretorio-universidade.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório Universidade</span><span class="url">diretorio-universidade.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://diretorio-vestibular.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Diretório Vestibular: Literatura</span><span class="url">diretorio-vestibular.oracaobomdiajesus.workers.dev</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Casa, alimentos e finanças <small>3</small></h2>
+      <ul>
+        <li><a class="card" href="https://biblioteca-alimentos.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Biblioteca de Alimentos</span><span class="url">biblioteca-alimentos.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://contabilidade-pessoal.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Contabilidade Pessoal</span><span class="url">contabilidade-pessoal.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://contabilidade-doces.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Contabilidade Doces</span><span class="url">contabilidade-doces.oracaobomdiajesus.workers.dev</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Marketing e ferramentas <small>2</small></h2>
+      <ul>
+        <li><a class="card" href="https://central-ferramentas.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Central de Ferramentas</span><span class="url">central-ferramentas.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://guia-ferramentas-mkt.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Guia de Ferramentas de Marketing</span><span class="url">guia-ferramentas-mkt.oracaobomdiajesus.workers.dev</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Sites modelo e clientes <small>6</small></h2>
+      <ul>
+        <li><a class="card" href="https://site-modelo-institucional.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Site Modelo Institucional</span><span class="url">site-modelo-institucional.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://site-modelo-institucional-completo.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Site Modelo Institucional Completo</span><span class="url">site-modelo-institucional-completo.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://site-modelo-catalogo.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Site Modelo Catálogo</span><span class="url">site-modelo-catalogo.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://site-modelo-catalogo-completo.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Site Modelo Catálogo Completo</span><span class="url">site-modelo-catalogo-completo.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://padaria-vila-nova.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Padaria Vila Nova</span><span class="url">padaria-vila-nova.oracaobomdiajesus.workers.dev</span></a></li>
+        <li><a class="card" href="https://eleventy-sveltia-cms-starter-templateste2.oracaobomdiajesus.workers.dev/" target="_blank" rel="noopener"><span class="nome">Teste Eleventy + Sveltia CMS</span><span class="url">eleventy-sveltia-cms-starter-templateste2.oracaobomdiajesus.workers.dev</span></a></li>
+      </ul>
+    </section>
+    <p class="vazio" id="vazio">Nenhum site encontrado.</p>
   </main>
+  <footer>Atualizado em 9 de dezembro de 2026</footer>
+  <script>
+    const busca = document.getElementById('busca');
+    busca.addEventListener('input', () => {
+      const q = busca.value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      let achou = 0;
+      document.querySelectorAll('section').forEach(sec => {
+        let n = 0;
+        sec.querySelectorAll('li').forEach(li => {
+          const t = li.querySelector('.nome').textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+          const ok = t.includes(q);
+          li.style.display = ok ? '' : 'none';
+          if (ok) n++;
+        });
+        sec.style.display = n ? '' : 'none';
+        achou += n;
+      });
+      document.getElementById('vazio').style.display = achou ? 'none' : 'block';
+    });
+  </script>
 </body>
 </html>
